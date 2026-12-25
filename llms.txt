@@ -1,0 +1,31 @@
+# awesome-lists-directories-and-frameworks
+
+> The 1,000 most starred repositories on GitHub with "awesome" in their name, as GitHub reported them on 2026-12-25: stars, licence, last change, and whether the list is still kept up. Nothing here is rated by opinion.
+
+## Start here
+
+- [README](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md): what it is and how to use it
+
+## On the front page
+
+- [The numbers](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md#the-numbers): 1,000 lists, with 10,162,405 stars together; Licence: none stated 453, CC0-1.0 218, MIT 207, Apache-2.0 52, GPL-3.0 24, CC-BY-SA-4.0 13.
+- [By subject](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md#by-subject): A subject comes from words in a list's own name and topics, and in its description where its licence is open (the rules are in tools/make_awesome.py).
+- [The 150 most starred](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md#the-150-most-starred): All of them are in data/lists.jsonl and on the subject pages.
+- [How the numbers are made](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md#how-the-numbers-are-made): GitHub's search is asked for repositories with "awesome" in their name, most starred first: the first thousand.
+- [What this does not say](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md#what-this-does-not-say): Whether a list is good, or complete. A list with many stars can be out of date; the last change says more; A list without an open licence is shown with its facts only.
+- [Search it from an assistant](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/README.md#search-it-from-an-assistant): claude mcp add --transport http teleion-intel
+
+## Parts
+
+- [make_awesome.py](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/tools/make_awesome.py): Writes data/lists.jsonl, README.md, by_subject/.md and NOTICE.md from data/found.json (the answer of GitHub's search for repositories with "awesome" in their name, most starred
+
+## Data and settings
+
+- [found.json](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/data/found.json): Data file data/found.json of awesome-lists-directories-and-frameworks.
+- [left_out.json](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/data/left_out.json): Data file data/left_out.json of awesome-lists-directories-and-frameworks. Fields: lists.
+- [lists.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/data/lists.jsonl): Data file data/lists.jsonl of awesome-lists-directories-and-frameworks.
+
+## As data
+
+- [graph/items.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/graph/items.jsonl): everything above, one JSON object a line
+- [graph/connections.jsonl](https://github.com/Amarel-Taylor-Scott/awesome-lists-directories-and-frameworks/blob/main/graph/connections.jsonl): what belongs to what
